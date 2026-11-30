@@ -1,6 +1,6 @@
 {
 	"name": "@mcko/next",
-	"version": "0.0.0",
+	"version": "0.1.0",
 	"description": "Next.js helpers, one subpath per concern. @mcko/next/seo — a createSeo() factory producing canonical + hreflang alternates, Open Graph / Twitter metadata, a localized sitemap and robots, plus schema.org JSON-LD builders, all in Next-native shapes.",
 	"author": "mathiasck",
 	"license": "MIT",
