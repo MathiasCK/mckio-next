@@ -1,7 +1,7 @@
-# @mcko/next
+# @mckio/next
 
 ## 0.1.0
 
 ### Minor Changes
 
-- [`e5c5da9`](https://github.com/MathiasCK/mcko-next/commit/e5c5da9ac55308bd866c0834284d253a7b1aec41) Thanks [@MathiasCK](https://github.com/MathiasCK)! - Initial release — `@mcko/next/seo`: a `createSeo()` factory producing canonical + `hreflang` alternates, Open Graph / Twitter metadata, a localized sitemap and robots, plus `organizationJsonLd`, `websiteJsonLd` and `breadcrumbJsonLd` builders.
+- [`e5c5da9`](https://github.com/MathiasCK/mcko-next/commit/e5c5da9ac55308bd866c0834284d253a7b1aec41) Thanks [@MathiasCK](https://github.com/MathiasCK)! - Initial release — `@mckio/next/seo`: a `createSeo()` factory producing canonical + `hreflang` alternates, Open Graph / Twitter metadata, a localized sitemap and robots, plus `organizationJsonLd`, `websiteJsonLd` and `breadcrumbJsonLd` builders.

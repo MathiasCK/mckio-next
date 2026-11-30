@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "@mcko/next",
+      "name": "@mckio/next",
       "devDependencies": {
         "@changesets/changelog-github": "^2.0.0",
         "@changesets/cli": "^3.1.0",

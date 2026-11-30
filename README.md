@@ -1,29 +1,29 @@
-# ▲ @mcko/next
+# ▲ @mckio/next
 
 Next.js helpers 🧩 — one subpath per concern, zero runtime dependencies 🪶.
 
 | Subpath | What it does |
 | --- | --- |
-| [`@mcko/next/seo`](#-mckonextseo) | Locale-aware metadata, `hreflang` alternates, sitemap, robots and JSON-LD |
+| [`@mckio/next/seo`](#-mckionextseo) | Locale-aware metadata, `hreflang` alternates, sitemap, robots and JSON-LD |
 
 ## 📥 Install
 
 ```bash
-bun add @mcko/next
-# or: npm i @mcko/next
+bun add @mckio/next
+# or: npm i @mckio/next
 ```
 
 `next` is a **peer** dependency (`^15 || ^16`) — the package only imports its types, so nothing is bundled twice. Ships compiled ESM + `.d.ts`, so it works without `transpilePackages`.
 
 ---
 
-## 🌍 `@mcko/next/seo`
+## 🌍 `@mckio/next/seo`
 
 One `createSeo()` call per app. Everything it returns is a **Next-native shape** — hand it straight to `generateMetadata`, `app/sitemap.ts` and `app/robots.ts` with no adapters.
 
 ```ts
 // lib/seo.ts
-import { createSeo } from "@mcko/next/seo";
+import { createSeo } from "@mckio/next/seo";
 
 export const seo = createSeo({
   baseUrl: process.env.SITE_URL!,
@@ -87,7 +87,7 @@ export default robots;
 ### 🧬 JSON-LD
 
 ```ts
-import { organizationJsonLd, websiteJsonLd, breadcrumbJsonLd } from "@mcko/next/seo";
+import { organizationJsonLd, websiteJsonLd, breadcrumbJsonLd } from "@mckio/next/seo";
 
 <script
   type="application/ld+json"
