@@ -1,0 +1,66 @@
+{
+	"name": "@mcko/next",
+	"version": "0.0.0",
+	"description": "Next.js helpers, one subpath per concern. @mcko/next/seo — a createSeo() factory producing canonical + hreflang alternates, Open Graph / Twitter metadata, a localized sitemap and robots, plus schema.org JSON-LD builders, all in Next-native shapes.",
+	"author": "mathiasck",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/MathiasCK/mcko-next.git"
+	},
+	"homepage": "https://github.com/MathiasCK/mcko-next#readme",
+	"bugs": {
+		"url": "https://github.com/MathiasCK/mcko-next/issues"
+	},
+	"keywords": [
+		"nextjs",
+		"seo",
+		"metadata",
+		"hreflang",
+		"alternates",
+		"sitemap",
+		"robots",
+		"open-graph",
+		"json-ld",
+		"i18n",
+		"typescript"
+	],
+	"type": "module",
+	"exports": {
+		"./seo": {
+			"types": "./dist/seo/index.d.ts",
+			"default": "./dist/seo/index.js"
+		},
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist",
+		"src",
+		"package.json",
+		"README.md"
+	],
+	"sideEffects": false,
+	"publishConfig": {
+		"access": "public"
+	},
+	"packageManager": "bun@1.2.16",
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"build": "rm -rf dist && tsc --project tsconfig.build.json",
+		"changeset": "changeset",
+		"deploy": "bun run scripts/release.ts"
+	},
+	"peerDependencies": {
+		"next": "^15 || ^16"
+	},
+	"devDependencies": {
+		"@changesets/changelog-github": "^2.0.0",
+		"@changesets/cli": "^3.1.0",
+		"@types/node": "^22.10.2",
+		"next": "^16.0.0",
+		"typescript": "5.9.3"
+	}
+}
